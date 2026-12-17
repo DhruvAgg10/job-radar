@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Job Radar</title>
+<style>
+:root{--bg:#fafaf7;--card:#fff;--ink:#16181d;--mute:#6b7280;--line:#e7e5df;--accent:#0f6b4f;--soft:#e8f3ee;--warn:#9a5b00}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 -apple-system,Segoe UI,Inter,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:28px 24px 8px;max-width:1180px;margin:auto}
+h1{margin:0;font-size:26px;letter-spacing:-.02em}h1 span{color:var(--accent)}
+.sub{color:var(--mute);font-size:13px;margin-top:4px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:#fff3d6;color:var(--warn);margin-left:8px;vertical-align:middle}
+.wrap{max-width:1180px;margin:auto;padding:12px 24px 60px;display:grid;grid-template-columns:230px 1fr;gap:24px}
+aside{position:sticky;top:12px;align-self:start}
+aside h3{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:18px 0 6px}
+.opt{display:flex;justify-content:space-between;padding:5px 9px;border-radius:7px;cursor:pointer;font-size:14px}
+.opt:hover{background:#f0efe9}.opt.on{background:var(--soft);color:var(--accent);font-weight:600}
+.opt small{color:var(--mute)}
+.top{display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+input[type=search]{flex:1;min-width:220px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+.tabs{display:flex;background:#efeee8;border-radius:10px;padding:3px}
+.tabs button{border:0;background:none;padding:7px 14px;border-radius:8px;cursor:pointer;font-size:14px;color:var(--mute)}
+.tabs button.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 2px #0001}
+label.chk{font-size:13px;color:var(--mute);display:flex;gap:5px;align-items:center}
+.count{color:var(--mute);font-size:13px;margin:4px 0 10px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:8px;cursor:pointer;display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center}
+.job:hover{border-color:#c9c6bc}
+.logo{width:40px;height:40px;border-radius:9px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-weight:700}
+.t{font-weight:600}.m{color:var(--mute);font-size:13px}
+.tags span{font-size:11.5px;padding:2px 8px;border-radius:99px;background:#f1f0ea;margin-right:4px;white-space:nowrap}
+.pay{color:var(--accent);font-weight:600;font-size:13px;text-align:right}
+.new{background:#dff5e8!important;color:var(--accent)}
+.star{font-size:18px;color:#cfccc2;background:none;border:0;cursor:pointer}.star.on{color:#e3a008}
+.detail{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:12px;margin-top:4px;cursor:default}
+.detail a.btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-size:14px;margin:0 6px 6px 0}
+.detail a.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.detail h4{margin:12px 0 6px;font-size:13px}
+.person{font-size:14px;margin:3px 0}.person a{color:var(--accent)}
+.secret{background:#fff8e6;border:1px solid #f3dfa8;border-radius:8px;padding:8px 10px;font-size:14px;margin-top:6px}
+.lnk{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:6px;font-size:14px}.lnk a{color:var(--accent);text-decoration:none}
+.empty{color:var(--mute);font-size:13px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}aside{position:static}.job{grid-template-columns:1fr auto}.logo{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Job <span>Radar</span><span class="badge" id="modeBadge"></span></h1>
+  <div class="sub">Marketing · Finance · Ops · Strategy · Product · Sales roles, read straight from company job boards (Greenhouse, Lever, Ashby, Workday, SmartRecruiters…). Refreshed nightly; anything posted more than 14 days ago is dropped. Updated {{UPDATED}}.</div>
+</header>
+<div class="wrap">
+  <aside>
+    <h3>Sector</h3><div id="f-sector"></div>
+    <h3>Function</h3><div id="f-function"></div>
+    <h3>Level</h3><div id="f-level"></div>
+    <h3>Experience asked</h3><div id="f-exp"></div>
+    <h3>Work mode</h3><div id="f-mode"></div>
+    <h3>Company HQ</h3><div id="f-home"></div>
+  </aside>
+  <main>
+    <div class="top">
+      <input type="search" id="q" placeholder="Search role, company, city…">
+      <div class="tabs" id="region"></div>
+    </div>
+    <div class="top">
+      <label class="chk"><input type="checkbox" id="payOnly"> Pay listed</label>
+      <div class="tabs" id="age"></div>
+      <label class="chk"><input type="checkbox" id="starOnly"> Shortlist</label>
+    </div>
+    <div class="count" id="count"></div>
+    <div id="list"></div>
+    <div id="links"></div>
+  </main>
+</div>
+<script>
+const JOBS = /*JOBS*/[];
+const MODE = "{{MODE}}";
+document.getElementById('modeBadge').textContent = MODE === 'personal' ? 'personal copy' : '';
+const LINKS = /*LINKS*/[];
+const FACETS = ['sector','function','level','exp','mode','home'];
+const S = {sector:null, function:null, level:null, exp:null, mode:null, home:null, region:'All', age:14, q:'', payOnly:false, starOnly:false, open:null};
+const store = (()=>{try{localStorage.setItem('jr','1');return localStorage}catch(e){const m={};return{getItem:k=>m[k]??null,setItem:(k,v)=>m[k]=v}}})();
+const stars = new Set(JSON.parse(store.getItem('jr-stars') || '[]'));
+const ORDER = {level:['Intern','Entry / Associate','Mid','Manager','Senior','Leadership'], exp:['0–2 yrs','2–5 yrs','5–8 yrs','8+ yrs','Not stated'], mode:['On-site','Hybrid','Remote']};
+const val = (j,k) => k==='exp' ? (j.exp || 'Not stated') : k==='home' ? (j.home==='India' ? 'Indian company' : 'Global company') : j[k];
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const days = j => (Date.now() - new Date(j.posted || j.first_seen)) / 864e5;
+const ago = j => { const d = Math.floor(days(j)); return d < 1 ? 'today' : d === 1 ? '1 day ago' : d + ' days ago'; };
+
+function match(j, skip){
+  for (const k of FACETS) if (k !== skip && S[k] && val(j,k) !== S[k]) return false;
+  if (skip !== 'region' && S.region !== 'All' && j.region !== S.region) return false;
+  if (S.payOnly && !j.pay) return false;
+  if (skip !== 'age' && days(j) > S.age) return false;
+  if (S.starOnly && !stars.has(j.id)) return false;
+  if (S.q){ const h = (j.title+' '+j.company+' '+j.location+' '+j.function).toLowerCase();
+    if (!S.q.toLowerCase().split(/\s+/).every(w => h.includes(w))) return false; }
+  return true;
+}
+function facet(key){
+  const counts = {}; JOBS.filter(j => match(j, key)).forEach(j => { const v = val(j,key); counts[v] = (counts[v]||0)+1; });
+  let keys = Object.keys(counts);
+  keys = ORDER[key] ? ORDER[key].filter(k => counts[k]) : keys.sort((a,b) => counts[b]-counts[a]);
+  const el = document.getElementById('f-'+key);
+  el.innerHTML = keys.map(k => `<div class="opt ${S[key]===k?'on':''}" data-k="${esc(k)}">${esc(k)}<small>${counts[k]}</small></div>`).join('');
+  el.querySelectorAll('.opt').forEach(o => o.onclick = () => { S[key] = S[key]===o.dataset.k ? null : o.dataset.k; render(); });
+}
+function regionTabs(){
+  const base = JOBS.filter(j => match(j,'region'));
+  const n = r => r==='All' ? base.length : base.filter(j => j.region===r).length;
+  const el = document.getElementById('region');
+  el.innerHTML = ['All','India','International','Remote'].map(r => `<button class="${S.region===r?'on':''}" data-r="${r}">${r==='All'?'All':r} · ${n(r)}</button>`).join('');
+  el.querySelectorAll('button').forEach(b => b.onclick = () => { S.region = b.dataset.r; render(); });
+}
+function liSearch(j, who){
+  const q = `${j.company} ${who}`;
+  return 'https://www.linkedin.com/search/results/people/?keywords=' + encodeURIComponent(q);
+}
+function detail(j){
+  const team = (j.team||[]).map(p => `<div class="person">${esc(p.name)} — ${esc(p.role||'')} · <a href="${esc(p.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></div>`).join('')
+    || '<div class="empty">No one looked up yet. Ask Claude: <code>/hiring-team ' + esc(j.id) + '</code></div>';
+  let secret = '';
+  if (MODE === 'personal'){
+    const c = j.contacts || {};
+    const row = (label, arr, fmt) => arr && arr.length ? `<div><b>${label}:</b> ${arr.map(fmt).join(', ')}</div>` : '';
+    secret = row('Email', c.emails, e => `<a href="mailto:${esc(e)}">${esc(e)}</a>`) + row('Phone', c.phones, esc)
+           + row('Form', c.forms, f => `<a href="${esc(f)}" target="_blank">${esc(f)}</a>`) + row('Notes', c.notes, esc);
+    secret = `<h4>Direct contact (personal copy only)</h4><div class="secret">${secret || 'None found yet.'}</div>`;
+  }
+  return `<div class="detail" onclick="event.stopPropagation()">
+    <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on ${esc(j.company)} ↗</a>
+    <a class="btn ghost" href="${liSearch(j, j.function==='HR & People'?'recruiter':'talent acquisition recruiter')}" target="_blank" rel="noopener">Find recruiters on LinkedIn</a>
+    <a class="btn ghost" href="${liSearch(j, j.function+' '+(j.region==='India'?'India':''))}" target="_blank" rel="noopener">Find ${esc(j.function)} team</a>
+    <h4>Hiring team</h4>${team}${secret}
+  </div>`;
+}
+function render(){
+  FACETS.forEach(facet); regionTabs(); ageTabs();
+  const rows = JOBS.filter(j => match(j));
+  document.getElementById('count').textContent = rows.length + ' roles';
+  const list = document.getElementById('list');
+  list.innerHTML = rows.slice(0, 400).map(j => `
+    <div class="job" data-id="${esc(j.id)}">
+      <div class="logo">${esc(j.company[0])}</div>
+      <div>
+        <div class="t">${esc(j.title)}</div>
+        <div class="m">${esc(j.company)} · ${esc(j.location || '—')} · ${ago(j)}</div>
+        <div class="tags"><span>${esc(j.sector)}</span><span>${esc(j.function)}</span><span>${esc(j.level)}</span>${j.exp?'<span>'+esc(j.exp)+'</span>':''}<span>${esc(j.mode)}</span>${days(j)<=2?'<span class="new">new</span>':''}${(j.team||[]).length?'<span>👤 '+j.team.length+'</span>':''}</div>
+      </div>
+      <div><div class="pay">${esc(j.pay||'')}</div><button class="star ${stars.has(j.id)?'on':''}" data-s="${esc(j.id)}" title="Shortlist">★</button></div>
+      ${S.open===j.id ? detail(j) : ''}
+    </div>`).join('') + (rows.length > 400 ? '<div class="empty">Showing first 400. Narrow the filters.</div>' : '');
+  linkDir();
+  list.querySelectorAll('.job').forEach(el => el.onclick = () => { S.open = S.open===el.dataset.id ? null : el.dataset.id; render(); });
+  list.querySelectorAll('.star').forEach(b => b.onclick = e => { e.stopPropagation();
+    stars.has(b.dataset.s) ? stars.delete(b.dataset.s) : stars.add(b.dataset.s);
+    store.setItem('jr-stars', JSON.stringify([...stars])); render(); });
+}
+function ageTabs(){
+  const el = document.getElementById('age');
+  el.innerHTML = [[1,'24h'],[3,'3 days'],[7,'7 days'],[14,'14 days']].map(([d,l]) => `<button class="${S.age===d?'on':''}" data-d="${d}">${l}</button>`).join('');
+  el.querySelectorAll('button').forEach(b => b.onclick = () => { S.age = +b.dataset.d; render(); });
+}
+function linkDir(){
+  const box = document.getElementById('links');
+  const q = S.q.toLowerCase();
+  const rows = LINKS.filter(c => (!S.sector || c.sector===S.sector) && (!q || c.name.toLowerCase().includes(q)));
+  box.innerHTML = rows.length ? `<h3 style="margin:26px 0 4px">No public feed: check these directly · ${rows.length}</h3><div class="m" style="margin-bottom:8px">Their portals block automated reading. Careers page, plus a LinkedIn Jobs search for the same company.</div>` + rows.map(c => `
+    <div class="lnk"><b>${esc(c.name)}</b> <span class="m">${esc(c.sector)} · ${esc(c.home==='India'?'Indian company':'Global company')}</span>
+    <span style="float:right">${c.careers?`<a href="${esc(c.careers)}" target="_blank" rel="noopener">Careers ↗</a> · `:''}<a href="https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(c.name)}&f_TPR=r1209600${c.home==='India'?'&location=India':''}" target="_blank" rel="noopener">LinkedIn jobs ↗</a> · <a href="https://www.naukri.com/${encodeURIComponent(c.name.toLowerCase().replace(/[^a-z0-9]+/g,'-'))}-jobs" target="_blank" rel="noopener">Naukri ↗</a> · <a href="https://www.iimjobs.com/search/${encodeURIComponent(c.name.toLowerCase().replace(/[^a-z0-9]+/g,'-'))}-jobs" target="_blank" rel="noopener">IIMjobs ↗</a></span></div>`).join('') : '';
+}
+document.getElementById('q').oninput = e => { S.q = e.target.value; render(); };
+['payOnly','starOnly'].forEach(k => document.getElementById(k).onchange = e => { S[k] = e.target.checked; render(); });
+render();
+</script>
+</body>
+</html>

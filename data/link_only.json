@@ -1,0 +1,728 @@
+[
+ {
+  "name": "Accenture",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.accenture.com/in-en/careers"
+ },
+ {
+  "name": "Adidas",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://careers.adidas-group.com"
+ },
+ {
+  "name": "Allbirds",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Alvarez & Marsal",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.alvarezandmarsal.com/careers"
+ },
+ {
+  "name": "Amazon",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "https://www.amazon.jobs/en/search?base_query=&loc_query=India"
+ },
+ {
+  "name": "American Express",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "https://www.americanexpress.com/en-us/careers"
+ },
+ {
+  "name": "Ather Energy",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": "https://www.atherenergy.com/careers"
+ },
+ {
+  "name": "Atlassian",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "https://www.atlassian.com/company/careers"
+ },
+ {
+  "name": "Axis Bank",
+  "sector": "Banking",
+  "home": "India",
+  "careers": "https://www.axisbank.com/careers"
+ },
+ {
+  "name": "BCG",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://careers.bcg.com"
+ },
+ {
+  "name": "Bain",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.bain.com/careers/find-a-role"
+ },
+ {
+  "name": "Bajaj Finserv",
+  "sector": "Banking",
+  "home": "India",
+  "careers": "https://www.bajajfinserv.in/careers"
+ },
+ {
+  "name": "Barclays",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Bijak",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "BrowserStack",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Cashfree",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.cashfree.com/careers"
+ },
+ {
+  "name": "Chargebee",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Checkout.com",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Citi",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "DHL",
+  "sector": "Mobility & Logistics",
+  "home": "Global",
+  "careers": "https://careers.dhl.com"
+ },
+ {
+  "name": "Dabur",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.dabur.com/careers"
+ },
+ {
+  "name": "Deel",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Delhivery",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": "https://www.delhivery.com/careers"
+ },
+ {
+  "name": "Dell",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Deloitte",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.deloitte.com/global/en/careers.html"
+ },
+ {
+  "name": "Dezerv",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.dezerv.in/careers"
+ },
+ {
+  "name": "Diageo",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Dream11",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": "https://www.dreamsports.group/careers"
+ },
+ {
+  "name": "EY",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://careers.ey.com"
+ },
+ {
+  "name": "Estee Lauder",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Etsy",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Expedia",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Flipkart",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "https://www.flipkartcareers.com"
+ },
+ {
+  "name": "GE HealthCare",
+  "sector": "Healthcare & Pharma",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Godrej Consumer",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.godrejcp.com/careers"
+ },
+ {
+  "name": "Goldman Sachs",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "https://higher.gs.com"
+ },
+ {
+  "name": "Google",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "https://www.google.com/about/careers/applications/jobs/results?location=India"
+ },
+ {
+  "name": "HDFC Bank",
+  "sector": "Banking",
+  "home": "India",
+  "careers": "https://www.hdfcbank.com/personal/about-us/careers"
+ },
+ {
+  "name": "Haleon",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "ICICI Bank",
+  "sector": "Banking",
+  "home": "India",
+  "careers": "https://www.icicicareers.com"
+ },
+ {
+  "name": "INDmoney",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.indmoney.com/careers"
+ },
+ {
+  "name": "ITC",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.itcportal.com/careers"
+ },
+ {
+  "name": "Intel",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "JPMorgan Chase",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "https://careers.jpmorgan.com"
+ },
+ {
+  "name": "Jar",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.myjar.app/careers"
+ },
+ {
+  "name": "Juspay",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://juspay.in/careers"
+ },
+ {
+  "name": "KPMG",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://kpmg.com/xx/en/careers.html"
+ },
+ {
+  "name": "Kearney",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.kearney.com/careers"
+ },
+ {
+  "name": "Kenvue",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Klarna",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "https://www.klarna.com/careers"
+ },
+ {
+  "name": "Kotak Securities",
+  "sector": "Banking",
+  "home": "India",
+  "careers": "https://www.kotak.com/en/careers.html"
+ },
+ {
+  "name": "L'Oreal",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://careers.loreal.com"
+ },
+ {
+  "name": "L.E.K. Consulting",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.lek.com/careers"
+ },
+ {
+  "name": "Lenskart",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.lenskart.com/careers"
+ },
+ {
+  "name": "Licious",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.licious.in/careers"
+ },
+ {
+  "name": "M2P Fintech",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://m2pfintech.com/careers"
+ },
+ {
+  "name": "Maersk",
+  "sector": "Mobility & Logistics",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Mahindra",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": "https://www.mahindra.com/careers"
+ },
+ {
+  "name": "MakeMyTrip",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": "https://careers.makemytrip.com"
+ },
+ {
+  "name": "Mamaearth (Honasa)",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://honasa.in/careers"
+ },
+ {
+  "name": "Marico",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://marico.com/india/careers"
+ },
+ {
+  "name": "Marqeta",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Mars",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://careers.mars.com"
+ },
+ {
+  "name": "McKinsey",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.mckinsey.com/careers/search-jobs"
+ },
+ {
+  "name": "Medtronic",
+  "sector": "Healthcare & Pharma",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Microsoft",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "https://jobs.careers.microsoft.com/global/en/search?lc=India"
+ },
+ {
+  "name": "Mondelez",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Myntra",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "https://careers.myntra.com"
+ },
+ {
+  "name": "Nestle",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://www.nestle.com/jobs"
+ },
+ {
+  "name": "Netflix",
+  "sector": "Media & Marketing",
+  "home": "Global",
+  "careers": "https://jobs.netflix.com"
+ },
+ {
+  "name": "Nykaa",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "https://www.nykaa.com/careers"
+ },
+ {
+  "name": "Ogilvy",
+  "sector": "Media & Marketing",
+  "home": "Global",
+  "careers": "https://www.ogilvy.com/careers"
+ },
+ {
+  "name": "Ola",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "PayPal",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "PepsiCo",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://www.pepsicojobs.com"
+ },
+ {
+  "name": "Perfios",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.perfios.com/careers"
+ },
+ {
+  "name": "Pfizer",
+  "sector": "Healthcare & Pharma",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Philips",
+  "sector": "Healthcare & Pharma",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "PhonePe",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.phonepe.com/careers"
+ },
+ {
+  "name": "PhysicsWallah",
+  "sector": "Edtech",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Pine Labs",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.pinelabs.com/careers"
+ },
+ {
+  "name": "Postman",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Pristyn Care",
+  "sector": "Healthcare & Pharma",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Publicis Sapient",
+  "sector": "Media & Marketing",
+  "home": "Global",
+  "careers": "https://careers.publicissapient.com"
+ },
+ {
+  "name": "PwC",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Rapido",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Rapyd",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Redseer",
+  "sector": "Consulting",
+  "home": "India",
+  "careers": "https://redseer.com/careers"
+ },
+ {
+  "name": "Revolut",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "https://www.revolut.com/careers"
+ },
+ {
+  "name": "Rippling",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Sanofi",
+  "sector": "Healthcare & Pharma",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "ShareChat",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Shiprocket",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Shopflo",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Simon-Kucher",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.simon-kucher.com/en/careers"
+ },
+ {
+  "name": "Smallcase",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.smallcase.com/careers"
+ },
+ {
+  "name": "Spinny",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Spotify",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Sprinklr",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "State Street",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Strategy&",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.strategyand.pwc.com/gx/en/careers.html"
+ },
+ {
+  "name": "Sugar Cosmetics",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Tata 1mg",
+  "sector": "Healthcare & Pharma",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "The Whole Truth",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Times Internet",
+  "sector": "Media & Marketing",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Uber",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "https://www.uber.com/careers"
+ },
+ {
+  "name": "Udaan",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Unilever / HUL",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://careers.unilever.com"
+ },
+ {
+  "name": "Urban Company",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "https://careers.urbancompany.com"
+ },
+ {
+  "name": "Visa",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "https://corporate.visa.com/en/jobs"
+ },
+ {
+  "name": "WPP",
+  "sector": "Media & Marketing",
+  "home": "Global",
+  "careers": "https://www.wpp.com/careers"
+ },
+ {
+  "name": "Walmart",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "Warby Parker",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": ""
+ },
+ {
+  "name": "WinZO",
+  "sector": "Media & Marketing",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "ZS Associates",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://jobs.zs.com"
+ },
+ {
+  "name": "Zepto",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "https://www.zeptonow.com/careers"
+ },
+ {
+  "name": "Zerodha",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://zerodha.com/careers"
+ },
+ {
+  "name": "Zetwerk",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": ""
+ },
+ {
+  "name": "Zoho",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": "https://www.zoho.com/careers"
+ },
+ {
+  "name": "boAt",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.boat-lifestyle.com/pages/careers"
+ },
+ {
+  "name": "upGrad",
+  "sector": "Edtech",
+  "home": "India",
+  "careers": ""
+ }
+]

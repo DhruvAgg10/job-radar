@@ -1,0 +1,7 @@
+private/
+data/private_contacts.json
+data/private_job_contacts.json
+data/run.log
+data/nightly.log
+__pycache__/
+.claude/settings.local.json

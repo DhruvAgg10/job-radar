@@ -1,0 +1,821 @@
+[
+ {
+  "name": "AB InBev",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:abinbev"
+ },
+ {
+  "name": "Adda247",
+  "sector": "Edtech",
+  "home": "India",
+  "careers": "",
+  "source": "keka:adda247"
+ },
+ {
+  "name": "Adobe",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:adobe/wd5/external_experienced"
+ },
+ {
+  "name": "Adyen",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "https://careers.adyen.com",
+  "source": "greenhouse:adyen"
+ },
+ {
+  "name": "Affirm",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:affirm"
+ },
+ {
+  "name": "Airbnb",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:airbnb"
+ },
+ {
+  "name": "Airtable",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:airtable"
+ },
+ {
+  "name": "Airwallex",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:airwallex"
+ },
+ {
+  "name": "Anthropic",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:anthropic"
+ },
+ {
+  "name": "Asana",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:asana"
+ },
+ {
+  "name": "Asian Paints",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.asianpaints.com/more/careers.html",
+  "source": "successfactors:careers.asianpaints.com"
+ },
+ {
+  "name": "Bajaj Auto",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": "",
+  "source": "successfactors:careers.bajajauto.com"
+ },
+ {
+  "name": "Bank of America",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:ghr/wd1/Lateral-US"
+ },
+ {
+  "name": "BlackRock",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:blackrock/wd1/BlackRock_Professional"
+ },
+ {
+  "name": "Bosch",
+  "sector": "Mobility & Logistics",
+  "home": "Global",
+  "careers": "",
+  "source": "smartrecruiters:boschgroup@in"
+ },
+ {
+  "name": "Brex",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:brex"
+ },
+ {
+  "name": "CRED",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://careers.cred.club",
+  "source": "lever:cred"
+ },
+ {
+  "name": "Canva",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "smartrecruiters:canva"
+ },
+ {
+  "name": "Careem",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:careem"
+ },
+ {
+  "name": "Cars24",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "",
+  "source": "keka:cars24"
+ },
+ {
+  "name": "Chime",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:chime"
+ },
+ {
+  "name": "Cleartax",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://cleartax.in/s/careers",
+  "source": "greenhouse:clear"
+ },
+ {
+  "name": "Clickpost",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": "",
+  "source": "keka:clickpost"
+ },
+ {
+  "name": "Cloudflare",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:cloudflare"
+ },
+ {
+  "name": "Coca-Cola",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://careers.coca-colacompany.com",
+  "source": "workday:coke/wd1/coca-cola-careers"
+ },
+ {
+  "name": "Coinbase",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:coinbase"
+ },
+ {
+  "name": "Colgate-Palmolive",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://jobs.colgate.com",
+  "source": "successfactors:jobs.colgate.com"
+ },
+ {
+  "name": "Coursera",
+  "sector": "Edtech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:coursera"
+ },
+ {
+  "name": "Databricks",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:databricks"
+ },
+ {
+  "name": "Datadog",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:datadog"
+ },
+ {
+  "name": "Deliveroo",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:deliveroo"
+ },
+ {
+  "name": "Discord",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:discord"
+ },
+ {
+  "name": "Disney",
+  "sector": "Media & Marketing",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:disney/wd5/disneycareer"
+ },
+ {
+  "name": "DoorDash",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:doordashusa"
+ },
+ {
+  "name": "Dropbox",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:dropbox"
+ },
+ {
+  "name": "Duolingo",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:duolingo"
+ },
+ {
+  "name": "Fi Money",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://fi.money/careers",
+  "source": "lever:fi"
+ },
+ {
+  "name": "Fidelity",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:fmr/wd1/FidelityCareers"
+ },
+ {
+  "name": "Figma",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:figma"
+ },
+ {
+  "name": "Flexport",
+  "sector": "Mobility & Logistics",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:flexport"
+ },
+ {
+  "name": "Freshworks",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": "",
+  "source": "smartrecruiters:freshworks"
+ },
+ {
+  "name": "Furlenco",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "",
+  "source": "keka:furlenco"
+ },
+ {
+  "name": "Glossier",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:glossier"
+ },
+ {
+  "name": "GoKwik",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "",
+  "source": "keka:gokwik"
+ },
+ {
+  "name": "Grab",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "",
+  "source": "smartrecruiters:grab"
+ },
+ {
+  "name": "Groww",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://groww.in/careers",
+  "source": "greenhouse:groww"
+ },
+ {
+  "name": "Gusto",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:gusto"
+ },
+ {
+  "name": "Gymshark",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:gymshark"
+ },
+ {
+  "name": "HP",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:hp/wd5/ExternalCareerSite"
+ },
+ {
+  "name": "HubSpot",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:hubspotjobs"
+ },
+ {
+  "name": "InMobi",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": "",
+  "source": "greenhouse:inmobi"
+ },
+ {
+  "name": "Instacart",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:instacart"
+ },
+ {
+  "name": "Intercom",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:intercom"
+ },
+ {
+  "name": "Jupiter",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://jupiter.money/careers",
+  "source": "keka:jupiter"
+ },
+ {
+  "name": "Kimberly-Clark",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:kimberlyclark/wd1/GLOBAL"
+ },
+ {
+  "name": "Kraft Heinz",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:heinz/wd1/KraftHeinz_Careers"
+ },
+ {
+  "name": "Kuku FM",
+  "sector": "Media & Marketing",
+  "home": "India",
+  "careers": "",
+  "source": "keka:kukufm"
+ },
+ {
+  "name": "Linear",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:linear"
+ },
+ {
+  "name": "Loop Health",
+  "sector": "Healthcare & Pharma",
+  "home": "India",
+  "careers": "",
+  "source": "keka:loop"
+ },
+ {
+  "name": "Lyft",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:lyft"
+ },
+ {
+  "name": "Mastercard",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:mastercard/wd1/CorporateCareers"
+ },
+ {
+  "name": "Meesho",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "https://www.meesho.io/jobs",
+  "source": "lever:meesho"
+ },
+ {
+  "name": "Mercury",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:mercury"
+ },
+ {
+  "name": "Minimalist",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "",
+  "source": "recruitee:minimalist"
+ },
+ {
+  "name": "Miro",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:miro"
+ },
+ {
+  "name": "MongoDB",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:mongodb"
+ },
+ {
+  "name": "Monzo",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:monzo"
+ },
+ {
+  "name": "Morgan Stanley",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:ms/wd5/External"
+ },
+ {
+  "name": "NVIDIA",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:nvidia/wd5/NVIDIAExternalCareerSite"
+ },
+ {
+  "name": "Navi",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://navi.com/careers",
+  "source": "ashby:navi"
+ },
+ {
+  "name": "Nike",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:nike/wd1/nke"
+ },
+ {
+  "name": "Niyo",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "",
+  "source": "keka:niyo"
+ },
+ {
+  "name": "Notion",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:notion"
+ },
+ {
+  "name": "Nubank",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:nubank"
+ },
+ {
+  "name": "Okta",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:okta"
+ },
+ {
+  "name": "Oliver Wyman",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://careers.oliverwyman.com",
+  "source": "workday:mmc/wd1/MMC"
+ },
+ {
+  "name": "OpenAI",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:openai"
+ },
+ {
+  "name": "P&G",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://www.pgcareers.com",
+  "source": "workday:pg/wd5/1000"
+ },
+ {
+  "name": "Payoneer",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:payoneer"
+ },
+ {
+  "name": "Paytm",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://paytm.com/careers",
+  "source": "lever:paytm"
+ },
+ {
+  "name": "Pinterest",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:pinterest"
+ },
+ {
+  "name": "Plaid",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:plaid"
+ },
+ {
+  "name": "Porter",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": "",
+  "source": "greenhouse:porter"
+ },
+ {
+  "name": "Praxis Global Alliance",
+  "sector": "Consulting",
+  "home": "India",
+  "careers": "https://www.praxisga.com/careers",
+  "source": "greenhouse:praxis"
+ },
+ {
+  "name": "Ramp",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "ashby:ramp"
+ },
+ {
+  "name": "Razorpay",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://razorpay.com/jobs",
+  "source": "greenhouse:razorpaysoftwareprivatelimited"
+ },
+ {
+  "name": "Reckitt",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://careers.reckitt.com",
+  "source": "successfactors:careers.reckitt.com"
+ },
+ {
+  "name": "Reddit",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:reddit"
+ },
+ {
+  "name": "Robinhood",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:robinhood"
+ },
+ {
+  "name": "Roland Berger",
+  "sector": "Consulting",
+  "home": "Global",
+  "careers": "https://www.rolandberger.com/en/Join",
+  "source": "smartrecruiters:rolandberger"
+ },
+ {
+  "name": "SAP",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "successfactors:careers.sap.com"
+ },
+ {
+  "name": "Salesforce",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:salesforce/wd12/External_Career_Site"
+ },
+ {
+  "name": "Scaler",
+  "sector": "Edtech",
+  "home": "India",
+  "careers": "",
+  "source": "ashby:scaler"
+ },
+ {
+  "name": "Signzy",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "",
+  "source": "keka:signzy"
+ },
+ {
+  "name": "Slice",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://www.sliceit.com/careers",
+  "source": "greenhouse:slice"
+ },
+ {
+  "name": "Slurrp Farm (Wholsum Foods)",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "",
+  "source": "keka:slurrp"
+ },
+ {
+  "name": "Snitch",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "",
+  "source": "keka:snitch"
+ },
+ {
+  "name": "SoFi",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:sofi"
+ },
+ {
+  "name": "Stripe",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:stripe"
+ },
+ {
+  "name": "Swiggy",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "",
+  "source": "smartrecruiters:swiggy"
+ },
+ {
+  "name": "Target",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:target/wd5/targetcareers"
+ },
+ {
+  "name": "Tata Consumer",
+  "sector": "FMCG & Consumer",
+  "home": "India",
+  "careers": "https://www.tataconsumer.com/careers",
+  "source": "successfactors:careers.tataconsumer.com"
+ },
+ {
+  "name": "Tata Motors",
+  "sector": "Mobility & Logistics",
+  "home": "India",
+  "careers": "",
+  "source": "successfactors:careers.tatamotors.com"
+ },
+ {
+  "name": "Tata Power",
+  "sector": "Industrial & Energy",
+  "home": "India",
+  "careers": "",
+  "source": "successfactors:careers.tatapower.com"
+ },
+ {
+  "name": "Teachmint",
+  "sector": "Edtech",
+  "home": "India",
+  "careers": "",
+  "source": "keka:teachmint"
+ },
+ {
+  "name": "Toast",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:toast"
+ },
+ {
+  "name": "Twilio",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:twilio"
+ },
+ {
+  "name": "Ubisoft",
+  "sector": "Media & Marketing",
+  "home": "Global",
+  "careers": "",
+  "source": "smartrecruiters:ubisoft2"
+ },
+ {
+  "name": "Unacademy",
+  "sector": "Edtech",
+  "home": "India",
+  "careers": "",
+  "source": "smartrecruiters:unacademy"
+ },
+ {
+  "name": "Unicommerce",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": "",
+  "source": "keka:unicommerce"
+ },
+ {
+  "name": "Upstox",
+  "sector": "Fintech",
+  "home": "India",
+  "careers": "https://upstox.com/careers",
+  "source": "smartrecruiters:upstox"
+ },
+ {
+  "name": "Vercel",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:vercel"
+ },
+ {
+  "name": "Wells Fargo",
+  "sector": "Banking",
+  "home": "Global",
+  "careers": "",
+  "source": "workday:wf/wd1/WellsFargoJobs"
+ },
+ {
+  "name": "Wise",
+  "sector": "Fintech",
+  "home": "Global",
+  "careers": "",
+  "source": "smartrecruiters:wise"
+ },
+ {
+  "name": "WorkIndia",
+  "sector": "Tech & Product",
+  "home": "India",
+  "careers": "",
+  "source": "keka:workindia"
+ },
+ {
+  "name": "Zomato (Eternal)",
+  "sector": "E-commerce & Quick commerce",
+  "home": "India",
+  "careers": "https://www.zomato.com/careers",
+  "source": "lever:eternal"
+ },
+ {
+  "name": "Zscaler",
+  "sector": "Tech & Product",
+  "home": "Global",
+  "careers": "",
+  "source": "greenhouse:zscaler"
+ }
+]
