@@ -29,7 +29,10 @@ project-specific there rather than in the master folder.
 - `src/providers.py`: greenhouse(+eu), lever(+eu), ashby, smartrecruiters, workable, recruitee, workday (`tenant/wdN/site`, India pass then general), keka (`<sub>.keka.com`, GUID read from the careers page), successfactors (host; RSS returns 20 per query, so it runs 12 India+function queries). Uses truststore because Python's bundled certificates reject Workday.
 - `src/fetch.py`: tags function, level, experience, mode, region and pay via `src/tag.py`, drops >14 days, writes `data/jobs.json`.
 - `src/build.py`: `site/index.html` (public, LinkedIn links only) + `private/jobs-personal.html` (gitignored, adds emails/phones/forms from `data/private_contacts.json`).
-- `nightly.ps1`: Windows task "JobRadar Nightly" at 23:00. Pushes `site/` only if `.git` exists.
+- Live: https://dhruvagg10.github.io/job-radar/ (repo DhruvAgg10/job-radar, GitHub Pages via Actions at 23:00 IST).
+- Workday rate-limits GitHub servers (429), so the laptop task "JobRadar Nightly" (22:30, `nightly.ps1`) fetches and pushes `data/jobs.json`; the cloud run keeps a failed company's previous jobs.
+- Contacts never go in committed files: `data/private_job_contacts.json` and `data/private_contacts.json` are gitignored.
+- `data/scanned_jobs.json`: roles read by hand via the `scan-portals` skill. Amazon (JSON) and Unilever (Radancy HTML) have their own fetchers.
 - Add companies: add a row to `data/registry.py`, then `python src/probe.py`. It rewrites `companies.json` + `link_only.json`.
 - Preview: launch config `job-radar` (port 8765). Pages are over 2 MB, too big for file:// in the preview pane.
 - LinkedIn: on demand only via the `hiring-team` skill. Never nightly.
