@@ -149,10 +149,10 @@ def _workday_posted(s, now):
     return now - timedelta(days=int(m.group(1))) if m else None
 
 
-def workday(slug, max_jobs=1500):
+def workday(slug, max_jobs=600):
     """India pass first (searchText matches location), then the general list. Dedupe by id."""
     seen = set()
-    for search, cap in (("India", 600), ("", max_jobs)):
+    for search, cap in (("India", 300), ("", max_jobs)):
         for j in _workday_pass(slug, search, cap):
             if j["id"] not in seen:
                 seen.add(j["id"])
@@ -182,7 +182,7 @@ def _workday_pass(slug, search, max_jobs):
                        location=j.get("locationsText", ""), posted=p.isoformat() if p else None,
                        url=f"{base}/en-US/{site}{j['externalPath']}", text="", pay=None)
         offset += 20
-        time.sleep(0.4)
+        time.sleep(0.2)
         if offset >= total:
             break
 
@@ -246,8 +246,51 @@ def successfactors(host):
                        posted=posted, url=link, text=text(desc.group(1)) if desc else "", pay=None)
 
 
+def amazon(query="IND"):
+    """amazon.jobs public JSON. slug = ISO3 country code, e.g. IND. Newest first, stops at 30 days."""
+    now = datetime.now(timezone.utc)
+    for offset in range(0, 1500, 100):
+        d = get(f"https://www.amazon.jobs/en/search.json?normalized_country_code%5B%5D={query}"
+                f"&result_limit=100&sort=recent&offset={offset}")
+        jobs = d.get("jobs", [])
+        if not jobs:
+            break
+        for j in jobs:
+            try:
+                p = datetime.strptime(j["posted_date"], "%B %d, %Y").replace(tzinfo=timezone.utc)
+            except Exception:
+                p = None
+            if p and (now - p).days > 30:
+                return
+            yield dict(id=f"az-{j['id_icims']}", title=j["title"], location=re.sub(r", IND$", ", India", j.get("normalized_location", "")),
+                       posted=p.isoformat() if p else None, url="https://www.amazon.jobs" + j["job_path"],
+                       text=text(j.get("basic_qualifications", "") + " " + j.get("description", "")), pay=None)
+
+
+def radancy(url):
+    """Radancy/TMP career sites (careers.unilever.com etc). slug = full search URL, '?p=N' pages."""
+    host = re.match(r"https?://[^/]+", "https://" + url).group(0)
+    seen = set()
+    for page in range(1, 11):
+        h = get_text(f"https://{url}{'&' if '?' in url else '?'}p={page}")
+        rows = re.findall(r'<a[^>]+href="(/[^"]*/job/[^"]+)"[^>]*>(.*?)</a>', h, re.S)
+        new = 0
+        for href, inner in rows:
+            if href in seen:
+                continue
+            seen.add(href)
+            new += 1
+            title = re.search(r"<h2[^>]*>(.*?)</h2>", inner, re.S)
+            loc = re.search(r'class="job-location[^"]*"[^>]*>(.*?)<', inner, re.S)
+            yield dict(id="rd-" + href.rstrip("/").rsplit("/", 1)[-1], title=text(title.group(1) if title else inner),
+                       location=text(loc.group(1)) + ", India" if loc and "India" in url else text(loc.group(1)) if loc else "",
+                       posted=None, url=host + href, text="", pay=None)
+        if not new:
+            break
+
+
 PROVIDERS = {f.__name__: f for f in (greenhouse, greenhouseeu, lever, levereu, ashby, smartrecruiters,
-                                     workable, recruitee, workday, keka, successfactors)}
+                                     workable, recruitee, workday, keka, successfactors, amazon, radancy)}
 
 
 def run(source):

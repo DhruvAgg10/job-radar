@@ -2,6 +2,7 @@
 Usage: python src/fetch.py
 """
 import concurrent.futures as cf
+import hashlib
 import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -39,10 +40,10 @@ def main():
     store = {j["id"]: j for j in json.loads(store_path.read_text(encoding="utf-8"))} if store_path.exists() else {}
 
     fresh, failed = {}, []
-    # Workday rate-limits per IP (429s from GitHub runners), so it gets its own 2-worker pool
+    # Workday rate-limits per IP (429s from GitHub runners), so it gets its own small pool
     wd = [c for c in companies if c["source"].startswith("workday:")]
     rest = [c for c in companies if not c["source"].startswith("workday:")]
-    with cf.ThreadPoolExecutor(14) as ex, cf.ThreadPoolExecutor(2) as wex:
+    with cf.ThreadPoolExecutor(14) as ex, cf.ThreadPoolExecutor(4) as wex:
         futs = {ex.submit(fetch_company, c): c for c in rest}
         futs.update({wex.submit(fetch_company, c): c for c in wd})
         for f in cf.as_completed(futs):
@@ -51,6 +52,25 @@ def main():
                     fresh[j["id"]] = j
             except Exception as e:
                 failed.append((futs[f]["name"], str(e)[:120]))
+
+    # Jobs Claude read by hand from portals with no feed (data/scanned_jobs.json).
+    # Entry: {company, title, url, location, posted?, scanned_on}. scanned_on is the age fallback.
+    sp = DATA / "scanned_jobs.json"
+    if sp.exists():
+        meta = {c["name"]: c for c in json.loads((DATA / "link_only.json").read_text(encoding="utf-8"))}
+        for s in json.loads(sp.read_text(encoding="utf-8")):
+            m = meta.get(s["company"], {})
+            jid = "sc-" + hashlib.md5(s["url"].encode()).hexdigest()[:12]
+            fresh[jid] = {
+                "id": jid, "title": s["title"], "location": s.get("location", ""),
+                "posted": s.get("posted") or s["scanned_on"], "url": s["url"],
+                "company": s["company"], "sector": s.get("sector") or m.get("sector", "Other"),
+                "home": s.get("home") or m.get("home", "Global"),
+                "function": s.get("function") or tag_function(s["title"]) or "Strategy",
+                "level": tag_level(s["title"]), "exp": s.get("exp") or find_experience(s["title"], ""),
+                "region": tag_region(s.get("location", "")), "mode": s.get("mode") or "On-site",
+                "pay": s.get("pay"), "contacts": {}, "scanned": True,
+            }
 
     now = NOW.isoformat()
     merged = {}

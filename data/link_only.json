@@ -24,12 +24,6 @@
   "careers": "https://www.alvarezandmarsal.com/careers"
  },
  {
-  "name": "Amazon",
-  "sector": "E-commerce & Quick commerce",
-  "home": "Global",
-  "careers": "https://www.amazon.jobs/en/search?base_query=&loc_query=India"
- },
- {
   "name": "American Express",
   "sector": "Banking",
   "home": "Global",
@@ -640,12 +634,6 @@
   "sector": "E-commerce & Quick commerce",
   "home": "India",
   "careers": ""
- },
- {
-  "name": "Unilever / HUL",
-  "sector": "FMCG & Consumer",
-  "home": "Global",
-  "careers": "https://careers.unilever.com"
  },
  {
   "name": "Urban Company",

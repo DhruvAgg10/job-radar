@@ -83,7 +83,7 @@ Simon-Kucher|Consulting|Global|simonkucher,simonkucherpartners||https://www.simo
 Strategy&|Consulting|Global|||https://www.strategyand.pwc.com/gx/en/careers.html
 Redseer|Consulting|India|redseer,redseerstrategy||https://redseer.com/careers
 Praxis Global Alliance|Consulting|India|praxis,praxisglobalalliance||https://www.praxisga.com/careers
-Unilever / HUL|FMCG & Consumer|Global|||https://careers.unilever.com
+Unilever / HUL|FMCG & Consumer|Global|radancy:careers.unilever.com/en/search-jobs/India/34155/2/1269750/22/79/50/2||
 Nestle|FMCG & Consumer|Global|||https://www.nestle.com/jobs
 P&G|FMCG & Consumer|Global||pg:1000|https://www.pgcareers.com
 L'Oreal|FMCG & Consumer|Global|||https://careers.loreal.com
@@ -130,7 +130,7 @@ Urban Company|E-commerce & Quick commerce|India|urbancompany,urbanclap||https://
 Cars24|E-commerce & Quick commerce|India|keka:cars24||
 Spinny|E-commerce & Quick commerce|India|spinny||
 Udaan|E-commerce & Quick commerce|India|udaan||
-Amazon|E-commerce & Quick commerce|Global|||https://www.amazon.jobs/en/search?base_query=&loc_query=India
+Amazon|E-commerce & Quick commerce|Global|amazon:IND||
 Walmart|E-commerce & Quick commerce|Global||walmart:WalmartExternal|
 Target|E-commerce & Quick commerce|Global||target:targetcareers|
 Instacart|E-commerce & Quick commerce|Global|instacart||

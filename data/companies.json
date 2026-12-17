@@ -56,6 +56,13 @@
   "source": "ashby:airwallex"
  },
  {
+  "name": "Amazon",
+  "sector": "E-commerce & Quick commerce",
+  "home": "Global",
+  "careers": "https://www.amazon.jobs/en/search?base_query=&loc_query=India",
+  "source": "amazon:IND"
+ },
+ {
   "name": "Anthropic",
   "sector": "Tech & Product",
   "home": "Global",
@@ -768,6 +775,13 @@
   "home": "India",
   "careers": "",
   "source": "keka:unicommerce"
+ },
+ {
+  "name": "Unilever / HUL",
+  "sector": "FMCG & Consumer",
+  "home": "Global",
+  "careers": "https://careers.unilever.com",
+  "source": "radancy:careers.unilever.com/en/search-jobs/India/34155/2/1269750/22/79/50/2"
  },
  {
   "name": "Upstox",
