@@ -39,8 +39,12 @@ def main():
     store = {j["id"]: j for j in json.loads(store_path.read_text(encoding="utf-8"))} if store_path.exists() else {}
 
     fresh, failed = {}, []
-    with cf.ThreadPoolExecutor(16) as ex:
-        futs = {ex.submit(fetch_company, c): c for c in companies}
+    # Workday rate-limits per IP (429s from GitHub runners), so it gets its own 2-worker pool
+    wd = [c for c in companies if c["source"].startswith("workday:")]
+    rest = [c for c in companies if not c["source"].startswith("workday:")]
+    with cf.ThreadPoolExecutor(14) as ex, cf.ThreadPoolExecutor(2) as wex:
+        futs = {ex.submit(fetch_company, c): c for c in rest}
+        futs.update({wex.submit(fetch_company, c): c for c in wd})
         for f in cf.as_completed(futs):
             try:
                 for j in f.result():
